@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="620" fill="#ffffff"/>
+
+  <!-- 左：转盘 -->
+  <rect x="20" y="20" width="380" height="580" rx="14" fill="#f5f7fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="210" y="52" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">第 3 步：转盘拧到刚写的号码</text>
+
+  <circle cx="210" cy="300" r="128" fill="#e1e6eb" stroke="#8c959f" stroke-width="3"/>
+  <circle cx="210" cy="300" r="66" fill="#c7cfd8" stroke="#8c959f" stroke-width="2"/>
+  <text x="210" y="292" font-size="12" fill="#57606a" text-anchor="middle">CUSTOM</text>
+  <text x="210" y="312" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle">M 記憶</text>
+
+  <!-- 挡位标记 -->
+  <g font-size="15" font-weight="700">
+    <text x="210" y="188" fill="#57606a" text-anchor="middle">1</text>
+    <text x="278" y="232" fill="#57606a" text-anchor="middle">2</text>
+    <text x="278" y="376" fill="#1f6feb" text-anchor="middle">3</text>
+    <text x="210" y="420" fill="#57606a" text-anchor="middle">4</text>
+    <text x="142" y="376" fill="#57606a" text-anchor="middle">C1</text>
+    <text x="142" y="232" fill="#57606a" text-anchor="middle">M</text>
+  </g>
+  <circle cx="278" cy="366" r="20" fill="none" stroke="#1f6feb" stroke-width="3"/>
+  <circle cx="278" cy="366" r="7" fill="#1f6feb"/>
+
+  <text x="210" y="470" font-size="13" fill="#57606a" text-anchor="middle">写的是 M3，转盘就停在 3 上</text>
+  <text x="210" y="494" font-size="13" fill="#57606a" text-anchor="middle">拧到别的挡位调出，看到的是另一套设置</text>
+  <rect x="44" y="516" width="332" height="56" rx="8" fill="#fff8c5" stroke="#d4a72c"/>
+  <text x="60" y="538" font-size="12" fill="#57606a">⚠ 别拧到 M 档再存：M 档自己的图片配置是</text>
+  <text x="60" y="556" font-size="12" fill="#57606a">PP3，存进 M3 会把写好的 PP4 盖掉。</text>
+
+  <!-- 右：菜单路径 -->
+  <rect x="420" y="20" width="480" height="580" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="660" y="52" font-size="15" font-weight="700" fill="#1f2328" text-anchor="middle">第 4 步：菜单路径</text>
+
+  <g>
+    <circle cx="452" cy="96" r="15" fill="#1f6feb"/><text x="452" y="101" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="480" y="101" font-size="14" fill="#1f2328">拔掉 USB 线，机身继续开机</text>
+  </g>
+  <path d="M452 114 L452 138" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+  <g>
+    <circle cx="452" cy="152" r="15" fill="#1f6feb"/><text x="452" y="157" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="480" y="157" font-size="14" fill="#1f2328">按 <tspan font-weight="700">MENU</tspan>，进「拍摄设置 1」</text>
+  </g>
+  <path d="M452 170 L452 194" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+  <g>
+    <circle cx="452" cy="208" r="15" fill="#1f6feb"/><text x="452" y="213" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="480" y="213" font-size="14" fill="#1f2328">选 <tspan font-weight="700">「拍摄设置调出」</tspan></text>
+  </g>
+  <path d="M452 226 L452 250" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+  <g>
+    <circle cx="452" cy="264" r="15" fill="#1f6feb"/><text x="452" y="269" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+    <text x="480" y="269" font-size="14" fill="#1f2328">选刚写入的 <tspan font-weight="700">M3</tspan> 并确认</text>
+  </g>
+  <path d="M452 282 L452 306" stroke="#8c959f" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+  <g>
+    <circle cx="452" cy="320" r="15" fill="#2da44e"/><text x="452" y="325" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <text x="480" y="325" font-size="14" fill="#1f2328">打开「图片配置文件」核对</text>
+  </g>
+
+  <!-- 核对清单 -->
+  <rect x="444" y="356" width="432" height="216" rx="10" fill="#f0fff4" stroke="#2da44e" stroke-width="1.5"/>
+  <text x="466" y="386" font-size="14" font-weight="700" fill="#116329">屏幕上应该看到：</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="470" y="416">✓ 图片配置文件　<tspan font-weight="700">PP4</tspan></text>
+    <text x="470" y="442">✓ 伽马　<tspan font-weight="700">Cine4</tspan>　色彩模式　<tspan font-weight="700">Cinema</tspan></text>
+    <text x="470" y="468">✓ 黑色等级　<tspan font-weight="700">12</tspan>　黑伽马　<tspan font-weight="700">窄 / -3</tspan></text>
+    <text x="470" y="494">✓ 膝点　<tspan font-weight="700">手动 90% / 斜率 3</tspan></text>
+    <text x="470" y="520">✓ 白平衡　<tspan font-weight="700">色温/滤光片 4300K</tspan></text>
+    <text x="470" y="546">✓ A-B　<tspan font-weight="700">A0.5</tspan>　G-M　<tspan font-weight="700">G0.5</tspan></text>
+  </g>
+
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+</svg>

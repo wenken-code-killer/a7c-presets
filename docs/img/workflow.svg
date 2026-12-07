@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="1000" height="230" fill="#ffffff"/>
+
+  <!-- 步骤 1 -->
+  <g>
+    <rect x="20" y="52" width="176" height="118" rx="12" fill="#f5f7fa" stroke="#d0d7de" stroke-width="1.5"/>
+    <circle cx="108" cy="52" r="16" fill="#1f6feb"/>
+    <text x="108" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="108" y="100" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle">编辑草稿</text>
+    <text x="108" y="126" font-size="12.5" fill="#57606a" text-anchor="middle">设伽马、色彩模式、</text>
+    <text x="108" y="145" font-size="12.5" fill="#57606a" text-anchor="middle">白平衡等参数</text>
+  </g>
+  <path d="M204 111 L214 111" stroke="#8c959f" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤 2 -->
+  <g>
+    <rect x="218" y="52" width="176" height="118" rx="12" fill="#f5f7fa" stroke="#d0d7de" stroke-width="1.5"/>
+    <circle cx="306" cy="52" r="16" fill="#1f6feb"/>
+    <text x="306" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="306" y="100" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle">打开相机槽位</text>
+    <text x="306" y="126" font-size="12.5" fill="#57606a" text-anchor="middle">点顶部「相机槽位」</text>
+    <text x="306" y="145" font-size="12.5" fill="#57606a" text-anchor="middle">选择 M1–M4</text>
+  </g>
+  <path d="M402 111 L412 111" stroke="#8c959f" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤 3 -->
+  <g>
+    <rect x="416" y="52" width="176" height="118" rx="12" fill="#eef6ff" stroke="#1f6feb" stroke-width="2"/>
+    <circle cx="504" cy="52" r="16" fill="#1f6feb"/>
+    <text x="504" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="504" y="100" font-size="16" font-weight="700" fill="#0a3069" text-anchor="middle">写入</text>
+    <text x="504" y="126" font-size="12.5" fill="#57606a" text-anchor="middle">原文件自动备份到</text>
+    <text x="504" y="145" font-size="12.5" fill="#57606a" text-anchor="middle">「文档\相机预设」</text>
+  </g>
+  <path d="M600 111 L610 111" stroke="#8c959f" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤 4 -->
+  <g>
+    <rect x="614" y="52" width="176" height="118" rx="12" fill="#f5f7fa" stroke="#d0d7de" stroke-width="1.5"/>
+    <circle cx="702" cy="52" r="16" fill="#1f6feb"/>
+    <text x="702" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="702" y="100" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle">拔 USB + 转盘</text>
+    <text x="702" y="126" font-size="12.5" fill="#57606a" text-anchor="middle">转盘拧到刚写的</text>
+    <text x="702" y="145" font-size="12.5" fill="#57606a" text-anchor="middle">号码并停住</text>
+  </g>
+  <path d="M798 111 L808 111" stroke="#8c959f" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 步骤 5 -->
+  <g>
+    <rect x="812" y="52" width="176" height="118" rx="12" fill="#f0fff4" stroke="#2da44e" stroke-width="2"/>
+    <circle cx="900" cy="52" r="16" fill="#2da44e"/>
+    <text x="900" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="900" y="100" font-size="16" font-weight="700" fill="#116329" text-anchor="middle">拍摄设置调出</text>
+    <text x="900" y="126" font-size="12.5" fill="#57606a" text-anchor="middle">菜单里调出对应 M，</text>
+    <text x="900" y="145" font-size="12.5" fill="#57606a" text-anchor="middle">设置在机身生效</text>
+  </g>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+
+  <!-- 底部提示 -->
+  <rect x="20" y="186" width="968" height="34" rx="8" fill="#fff8c5" stroke="#d4a72c" stroke-width="1"/>
+  <text x="34" y="208" font-size="12.5" fill="#57606a">出错别慌：任何时候点顶部「导出操作历史」，把生成的 txt 发到 Issues，维护者能按时间线定位。拔 USB 后才在机身上生效。</text>
+</svg>

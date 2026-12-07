@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="600" fill="#ffffff"/>
+
+  <!-- 窗口 -->
+  <rect x="20" y="20" width="880" height="560" rx="14" fill="#14181f" stroke="#2f3742" stroke-width="2"/>
+  <rect x="20" y="20" width="880" height="34" rx="14" fill="#1b2230"/>
+  <text x="40" y="42" font-size="13" fill="#8b96a5">预设配置（正式版）</text>
+  <circle cx="872" cy="37" r="5" fill="#3d4757"/>
+  <circle cx="856" cy="37" r="5" fill="#3d4757"/>
+
+  <!-- 侧边栏 -->
+  <rect x="20" y="54" width="190" height="526" fill="#101620"/>
+  <text x="44" y="96" font-size="17" font-weight="700" fill="#e6edf3">预设配置</text>
+  <text x="44" y="116" font-size="11.5" fill="#6e7b8d">正式版 · 索尼机身</text>
+
+  <rect x="36" y="140" width="158" height="30" rx="8" fill="#1f6feb" opacity="0.9"/>
+  <text x="50" y="160" font-size="13" fill="#ffffff">摄影预设</text>
+  <rect x="36" y="178" width="158" height="30" rx="8" fill="#1a2130"/>
+  <text x="50" y="198" font-size="13" fill="#8b96a5">全部预设　　12</text>
+  <rect x="36" y="214" width="158" height="30" rx="8" fill="#1a2130"/>
+  <text x="50" y="234" font-size="13" fill="#8b96a5">电影感　　　4</text>
+
+  <circle cx="48" cy="546" r="5" fill="#2da44e"/>
+  <text x="62" y="550" font-size="12" fill="#9aa7b6">ILCE-7C 已连接</text>
+
+  <!-- 顶栏信息 -->
+  <text x="232" y="86" font-size="14" fill="#9aa7b6">12 条草稿 · 4 个分组 · ILCE-7C</text>
+
+  <!-- 顶栏按钮 -->
+  <rect x="556" y="100" width="66" height="30" rx="8" fill="#1a2130"/>
+  <text x="572" y="120" font-size="12.5" fill="#9aa7b6">导入</text>
+  <rect x="628" y="100" width="80" height="30" rx="8" fill="#1a2130"/>
+  <text x="640" y="120" font-size="12.5" fill="#9aa7b6">导出全部</text>
+  <rect x="714" y="100" width="84" height="30" rx="8" fill="#263042" stroke="#f0883e" stroke-width="2"/>
+  <text x="728" y="120" font-size="12.5" fill="#ffffff">相机槽位</text>
+
+  <!-- 导出操作历史（虚线框） -->
+  <rect x="714" y="140" width="184" height="30" rx="8" fill="#263042" stroke="#d29922" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="728" y="160" font-size="12.5" fill="#f5d062">导出操作历史</text>
+
+  <!-- 预设卡片 -->
+  <g>
+    <rect x="232" y="196" width="196" height="98" rx="12" fill="#1a2130" stroke="#2f3742"/>
+    <text x="248" y="224" font-size="13.5" font-weight="700" fill="#e6edf3">电影感 · 冷调</text>
+    <text x="248" y="246" font-size="11.5" fill="#8b96a5">PP4 · Cine4 · Cinema</text>
+    <text x="248" y="266" font-size="11.5" fill="#8b96a5">4300K · A0.5 · G0.5</text>
+    <text x="248" y="286" font-size="11.5" fill="#58a6ff">已通过调出验证</text>
+  </g>
+  <g>
+    <rect x="440" y="196" width="196" height="98" rx="12" fill="#1a2130" stroke="#2f3742"/>
+    <text x="456" y="224" font-size="13.5" font-weight="700" fill="#e6edf3">日系 · 柔和</text>
+    <text x="456" y="246" font-size="11.5" fill="#8b96a5">PP3 · ITU709 · Pro</text>
+    <text x="456" y="266" font-size="11.5" fill="#8b96a5">自动 · 环境优先</text>
+  </g>
+
+  <!-- 左下说明 -->
+  <text x="232" y="340" font-size="13" fill="#6e7b8d">① 先选好一条草稿，再点右上角</text>
+  <text x="232" y="360" font-size="13" fill="#6e7b8d">　「相机槽位」（橙框）。</text>
+  <text x="232" y="390" font-size="13" fill="#9aa7b6">② 槽位浮层会列出 M1–M4 的时间戳、</text>
+  <text x="232" y="410" font-size="13" fill="#9aa7b6">　当前档位和这次要改的项数。</text>
+  <text x="232" y="440" font-size="13" fill="#9aa7b6">③ 绿框里的「写入」才会动手，</text>
+  <text x="232" y="460" font-size="13" fill="#9aa7b6">　写入前自动备份原文件。</text>
+  <text x="232" y="490" font-size="13" fill="#f5d062">④ 出问题时点「导出操作历史」，</text>
+  <text x="232" y="510" font-size="13" fill="#f5d062">　把 txt 发到 Issues。</text>
+
+  <!-- 槽位浮层 -->
+  <rect x="500" y="300" width="360" height="250" rx="14" fill="#0f1622" stroke="#f0883e" stroke-width="2"/>
+  <text x="524" y="332" font-size="15" font-weight="700" fill="#e6edf3">相机槽位</text>
+  <text x="812" y="332" font-size="12" fill="#6e7b8d">✕</text>
+
+  <g>
+    <rect x="522" y="348" width="316" height="38" rx="8" fill="#1a2130"/>
+    <text x="538" y="372" font-size="12.5" font-weight="700" fill="#e6edf3">M1</text>
+    <text x="576" y="372" font-size="11.5" fill="#8b96a5">20261205_132020 · PP3 · 饱和 0</text>
+  </g>
+  <g>
+    <rect x="522" y="392" width="316" height="38" rx="8" fill="#1a2130"/>
+    <text x="538" y="416" font-size="12.5" font-weight="700" fill="#e6edf3">M2</text>
+    <text x="576" y="416" font-size="11.5" fill="#8b96a5">20261205_132020 · PP3 · 饱和 6</text>
+  </g>
+  <g>
+    <rect x="522" y="436" width="316" height="38" rx="8" fill="#263042" stroke="#2da44e" stroke-width="1.5"/>
+    <text x="538" y="460" font-size="12.5" font-weight="700" fill="#e6edf3">M3</text>
+    <text x="576" y="460" font-size="11.5" fill="#58a6ff">PP4 改 28 项：黑位 6→12、Cine4…</text>
+    <rect x="756" y="444" width="66" height="24" rx="6" fill="#2da44e"/>
+    <text x="776" y="461" font-size="12" font-weight="700" fill="#ffffff">写入</text>
+  </g>
+  <g>
+    <rect x="522" y="480" width="316" height="38" rx="8" fill="#1a2130"/>
+    <text x="538" y="504" font-size="12.5" font-weight="700" fill="#e6edf3">M4</text>
+    <text x="576" y="504" font-size="11.5" fill="#8b96a5">20261205_132020 · PP3 · 饱和 4</text>
+  </g>
+  <text x="522" y="538" font-size="12" fill="#9aa7b6">绿框 = 选中这个槽，点「写入」开始</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+  <rect width="920" height="300" fill="#ffffff"/>
+
+  <rect x="20" y="20" width="880" height="240" rx="14" fill="#f5f7fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="460" y="56" font-size="16" font-weight="700" fill="#1f2328" text-anchor="middle">遇到问题？两步把现场交给我</text>
+
+  <!-- 步骤 A -->
+  <g>
+    <rect x="60" y="90" width="370" height="120" rx="12" fill="#ffffff" stroke="#d29922" stroke-width="2"/>
+    <circle cx="100" cy="126" r="17" fill="#d29922"/>
+    <text x="100" y="132" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+    <text x="134" y="132" font-size="15" font-weight="700" fill="#1f2328">点顶部「导出操作历史」</text>
+    <text x="84" y="162" font-size="12.5" fill="#57606a">生成 操作历史-年月日-时分秒.txt</text>
+    <text x="84" y="184" font-size="12.5" fill="#57606a">存到「文档\预设存档」，里面有完整时间线：</text>
+    <text x="84" y="202" font-size="12.5" fill="#57606a">连没连上相机、写了什么、失败在哪一步</text>
+  </g>
+
+  <path d="M438 150 L470 150" stroke="#8c959f" stroke-width="2" marker-end="url(#arr3)"/>
+
+  <!-- 步骤 B -->
+  <g>
+    <rect x="478" y="90" width="370" height="120" rx="12" fill="#ffffff" stroke="#1f6feb" stroke-width="2"/>
+    <circle cx="518" cy="126" r="17" fill="#1f6feb"/>
+    <text x="518" y="132" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
+    <text x="552" y="132" font-size="15" font-weight="700" fill="#1f2328">发到 GitHub Issues</text>
+    <text x="502" y="162" font-size="12.5" fill="#57606a">github.com/wenken-code-killer/a7c-presets/issues</text>
+    <text x="502" y="184" font-size="12.5" fill="#57606a">附上那个 txt + 一句话描述现象</text>
+    <text x="502" y="202" font-size="12.5" fill="#57606a">就能按时间线还原你点过什么</text>
+  </g>
+
+  <text x="460" y="242" font-size="12.5" fill="#57606a" text-anchor="middle">日志只含操作记录，不含草稿正文；不联网，不上报，只写这台电脑。</text>
+
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+</svg>
